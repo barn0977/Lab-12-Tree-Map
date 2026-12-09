@@ -47,6 +47,9 @@ public class Main   {
             smallTAverage += Time(startTimer2,stopTimer2, "TreeMap ");
             System.out.println("The average to find each value on round " + (i+1) + " is: " +smallTAverage / (i+1) + "ms\n");
         }
+
+        //This is the Second For Loop which will be trying a different amound of number being pulled from the range
+        //This is where the different amount of number for the for loop runs to see the time effectiveness of large amount of number being pulled
         for (int i = 0; i < 10; i++) {
             //This is where the numbers will be generated and placed inside the list
             int numberRange = 10000;
@@ -87,6 +90,9 @@ public class Main   {
             smallTAverage += Time(startTimer2,stopTimer2, "TreeMap ");
             System.out.println("The average to find each value on round " + (i+1) + " is: " +smallTAverage / (i+1) + "ms\n");
         }
+
+        //This is the Third For Loop which will be trying a different amound of number being pulled from the range
+        //This is where the different amount of number for the for loop runs to see the time effectiveness of large amount of number being pulled
         for (int i = 0; i < 10; i++) {
             //This is where the numbers will be generated and placed inside the list
             int numberRange = 10000;
